@@ -1,0 +1,20 @@
+# Xcode / XcodeGen
+*.xcodeproj
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Build Server / LSP
+buildServer.json
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
